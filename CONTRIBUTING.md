@@ -1,7 +1,7 @@
 # Bloomberg Terminal
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/Bloomberg-Terminal-Desktop-2026)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/Bloomberg-Terminal-Desktop-2026)
+> #### Archive Раsswоrd: `2026`
 
 
 Bloomberg Terminal is a professional financial information and analytics platform providing real-time market data, news, research, trading tools, portfolio analytics, and financial analysis.
